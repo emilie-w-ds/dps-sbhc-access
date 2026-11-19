@@ -1,0 +1,10 @@
+DPS/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large raw downloads (kept locally, not on GitHub — see README)
+Public_School_Locations_2024-25/
+data/Public_School_Locations_2024-25.geojson
+data/Public_School_Locations_2024-25.csv
+data/EDGE_GEOCODE_PUBLIC_TECHDOC.pdf
